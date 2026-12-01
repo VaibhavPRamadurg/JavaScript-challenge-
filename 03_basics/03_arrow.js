@@ -30,14 +30,14 @@ const chai2=()=>{ //this is called as arrow function
     // console.log(this.username)//undefined
     console.log(this)//gives empty
 }
-chai2()
+// chai2()
 
 // const addtwo=(num1,num2)=>{
 //     return num1+num2
 // }
 
 // const addtwo=(num1,num2)=> num1+num2//13
-// const addtwo=(num1,num2)=>(num1+num2)//13
-const addtwo=(num1,num2)=>({username:"Vaibhav",myage:19})//when returning objects in this form including brackets is must
+ const addtwo=(num1,num2)=>(num1+num2)//13
+// const addtwo=(num1,num2)=>({username:"Vaibhav",myage:19})//when returning objects in this form including brackets is must
 
 console.log(addtwo(6,7))

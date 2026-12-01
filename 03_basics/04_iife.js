@@ -8,3 +8,11 @@
 ((name)=>{
     console.log(`Good morning,${name}`)
 })("Vaibhav")
+
+//the javascript execution context consists of "Global execution Context" this context will be stored in "this" variable
+//in the browser the this variable/execution context refers to window object similarly each environments execution context will be different..
+//javascript is single threaded
+//there are other execution context such as function execution context and eval execution context
+//mainly javascript executes the code in two phases
+//1)Memory Creation Phase:
+//2)Execution Phase:
